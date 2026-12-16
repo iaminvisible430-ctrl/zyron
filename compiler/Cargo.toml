@@ -1,0 +1,10 @@
+[package]
+name = "zyron"
+version = "0.1.0"
+edition = "2021"
+description = "Zyron language compiler with Rust, C++, and Python source backends"
+license = "MIT"
+
+[[bin]]
+name = "zyron"
+path = "src/main.rs"
